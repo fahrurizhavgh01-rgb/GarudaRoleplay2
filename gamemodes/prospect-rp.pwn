@@ -4,11 +4,11 @@
        		============> [v0.8-beta]
        	 _____________________________________
 
-		   Prospect Roleplay
+		   Garuda Roleplay
 		   An Edit of Limitless Roleplay
 
 		   - Renisal
-		   https://www.prospectrp.net
+		   https://discord.gg/garudarp
 	   	 ___________________________________
 
 */
@@ -41,7 +41,7 @@
 // #define MYSQL_USERNAME  "root"
 // #define MYSQL_PASSWORD  ""
 // ---------------------------------------
-#define SERVER_NAME      	"Prospect Roleplay"
+#define SERVER_NAME      	"Garuda Roleplay"
 #define SERVER_REVISION  	"Prospect RP v0.8-beta"
 #define SERVER_ANTICHEAT 	"Athena"
 #define SERVER_MUSIC_URL 	"music.prospectrp.net"
@@ -12296,7 +12296,7 @@ stock LoadGeneralTextdraws()
 	TextDrawBackgroundColor(Tutorial[0], 255);
 	TextDrawFont(Tutorial[0], 0);
 
-	Tutorial[1] = TextDrawCreate(232.666809, 265.896209, "Prospect Roleplay - Tutorial");
+	Tutorial[1] = TextDrawCreate(232.666809, 265.896209, "Garuda Roleplay - Tutorial");
 	TextDrawLetterSize(Tutorial[1], 0.335000, 1.616592);
 	TextDrawAlignment(Tutorial[1], 1);
 	TextDrawColor(Tutorial[1], 144559871);
@@ -12306,7 +12306,7 @@ stock LoadGeneralTextdraws()
 	TextDrawFont(Tutorial[1], 1);
 	TextDrawSetProportional(Tutorial[1], 1);
 
-	Tutorial[2] = TextDrawCreate(318.666717, 290.370208, "Welcome to Prospect Roleplay! Thanks for choosing us as your Roleplay destination. We hope you enjoy our community.");
+	Tutorial[2] = TextDrawCreate(318.666717, 290.370208, "Welcome to Garuda Roleplay! Thanks for choosing us as your Roleplay destination. We hope you enjoy our community.");
 	TextDrawLetterSize(Tutorial[2], 0.195333, 1.052444);
 	TextDrawAlignment(Tutorial[2], 2);
 	TextDrawColor(Tutorial[2], -1);
@@ -12395,7 +12395,7 @@ stock LoadGeneralTextdraws()
 		TextDrawSetOutline(introTextdraws[3], 1);
 		TextDrawSetProportional(introTextdraws[3], 1);
 
-		introTextdraws[4] = TextDrawCreate(288.000000, 156.000000, "Prospect Roleplay");
+		introTextdraws[4] = TextDrawCreate(288.000000, 156.000000, "Garuda Roleplay");
 		TextDrawBackgroundColor(introTextdraws[4], 255);
 		TextDrawFont(introTextdraws[4], 3);
 		TextDrawLetterSize(introTextdraws[4], 0.750000, 2.999999);
@@ -15247,12 +15247,12 @@ ShowDialogToPlayer(playerid, dialogid)
 		}
 		case DIALOG_REGISTER:
 		{
-        	Dialog_Show(playerid, DIALOG_REGISTER, DIALOG_STYLE_PASSWORD, "{afafaf}Account Registration", "{afafaf}Welcome to {F7A763}Prospect Roleplay\n\n{afafaf}Enter your password of choice below to register:", "Register", "");
+        	Dialog_Show(playerid, DIALOG_REGISTER, DIALOG_STYLE_PASSWORD, "{afafaf}Account Registration", "{afafaf}Welcome to {F7A763}Garuda Roleplay\n\n{afafaf}Enter your password of choice below to register:", "Register", "");
 
 		}
 		case DIALOG_LOGIN:
 		{
-     		Dialog_Show(playerid, DIALOG_LOGIN, DIALOG_STYLE_PASSWORD, "{afafaf}Login", "{afafaf}Welcome to {F7A763}Prospect Roleplay.\n\n{afafaf}Enter your account password below to login:", "Login", "");
+     		Dialog_Show(playerid, DIALOG_LOGIN, DIALOG_STYLE_PASSWORD, "{afafaf}Login", "{afafaf}Welcome to {F7A763}Garuda Roleplay.\n\n{afafaf}Enter your account password below to login:", "Login", "");
 			SendClientMessage(playerid, COLOR_SERVERDEF, "[P:RP]{ffffff} You have 60 seconds to login otherwise you will be kicked from the server.");
 		}
 		case DIALOG_GENDER:
@@ -15665,7 +15665,7 @@ ShowDialogToPlayer(playerid, dialogid)
 		}
 		case DIALOG_RULES:
 		{
-		    Dialog_Show(playerid, DIALOG_RULES, DIALOG_STYLE_LIST, "List of Server Rules", "No third-party modifications such as cheats\nNo exploiting\nNo non-RP advertisements\nNo death-match\nNo spawn-killing\nNo revenge-killing\nNo non-RP car raming.\nNo heli-blading\nNo meta-gaming\nNo money farming\nNo lying to administrators\nRobbery Policy\nScamming Policy\nList of all rules may be available at www.prospectrp.net", "Close", "");
+		    Dialog_Show(playerid, DIALOG_RULES, DIALOG_STYLE_LIST, "List of Server Rules", "No third-party modifications such as cheats\nNo exploiting\nNo non-RP advertisements\nNo death-match\nNo spawn-killing\nNo revenge-killing\nNo non-RP car raming.\nNo heli-blading\nNo meta-gaming\nNo money farming\nNo lying to administrators\nRobbery Policy\nScamming Policy\nList of all rules may be available at discord.gg/garudarp", "Close", "");
 		}
 		case DIALOG_LOCATE:
 		{
@@ -29243,10 +29243,10 @@ public TutorialTimer(playerid, stage)
                 InterpolateCameraPos(playerid, -37.715755, -2101.054931, 121.661994, 3031.810302, -638.207458, 196.425064, 12000);
 				InterpolateCameraLookAt(playerid, -33.558185, -2098.420898, 120.781112, 3028.381103, -641.794555, 195.814514, 12000);
 
-				format(string, sizeof(string), "Welcome to Prospect Roleplay! Thanks for choosing us as your Roleplay Destination, we hope you enjoy your stay!");
-				strcat(string, "~n~Here at Prospect Roleplay, we pride ourselves in being a Medium Roleplay Community. Roleplay that is actually fun!");
+				format(string, sizeof(string), "Welcome to Garuda Roleplay! Thanks for choosing us as your Roleplay Destination, we hope you enjoy your stay!");
+				strcat(string, "~n~Here at Garuda Roleplay, we pride ourselves in being a Medium Roleplay Community. Roleplay that is actually fun!");
 				strcat(string, "~n~What fun is a community where the rules are so strict, you've got to roleplay breathing? We ain't got time for that.");
-                strcat(string, "~n~Anyway, please enjoy this short introduction to get to know Prospect Roleplay on a personal level.");
+                strcat(string, "~n~Anyway, please enjoy this short introduction to get to know Garuda Roleplay on a personal level.");
  				TextDrawSetString(Tutorial[2], string);
 
 				PlayerData[playerid][pTutorialTimer] = SetTimerEx("TutorialTimer", 16000, false, "ii", playerid, 2);
@@ -29281,7 +29281,7 @@ public TutorialTimer(playerid, stage)
 				SetPlayerPos(playerid, 1310.9757,-1445.2444,-27.2783);
 
 
-				format(string, sizeof(string), "This is the market area, the most common hangout on Prospect Roleplay");
+				format(string, sizeof(string), "This is the market area, the most common hangout on Garuda Roleplay");
 				strcat(string, "~n~You'll be starting out as a level 1 newbie with no upgrades. You'll need to level up with XP.");
 				strcat(string, "~n~For every hour you play, you'll gain 1 respect point. You earn this on your paycheck.");
                 strcat(string, "~n~Paychecks will be given out once every hour when the time hits xx:00.");
@@ -29301,7 +29301,7 @@ public TutorialTimer(playerid, stage)
 
 				SetPlayerPos(playerid, 1493.3798,-1668.6997,-15.7351);
 
-				format(string, sizeof(string), "Prospect Roleplay has many great factions to offer.");
+				format(string, sizeof(string), "Garuda Roleplay has many great factions to offer.");
 				strcat(string, "~n~You're currently looking at the Los Santos Police Department.");
 				strcat(string, "~n~Factions are legal organizations, each with their own unique roles.");
                 strcat(string, "~n~Factions are dedicated to helping the citizens of Los Santos,");
@@ -29322,7 +29322,7 @@ public TutorialTimer(playerid, stage)
 				SetPlayerPos(playerid, 2467.3708,-1666.0961,7.8903);
 
 				format(string, sizeof(string), "Doing things the legal way isnt your type? We've got you covered.");
-				strcat(string, "~n~Here on Prospect Roleplay we have an amazing gang system with many unique features!");
+				strcat(string, "~n~Here on Garuda Roleplay we have an amazing gang system with many unique features!");
 				strcat(string, "~n~Gangs are illegal organizations you may join by roleplaying with the higher ranks.");
                 strcat(string, "~n~Gangs offer many different types of roleplay, from street gangs to mafias & cartels.");
                 strcat(string, "~n~Gangs main objectives are to own the city of Los Santos by capturing points & turfs");
@@ -29342,7 +29342,7 @@ public TutorialTimer(playerid, stage)
 				SetPlayerPos(playerid, 2093.6177,-1302.5441,4.6590);
 
 				format(string, sizeof(string), "Want your own piece of real estate? We've got you covered!");
-				strcat(string, "~n~Here on Prospect Roleplay we offer a wide variety of property types you may own.");
+				strcat(string, "~n~Here on Garuda Roleplay we offer a wide variety of property types you may own.");
 				strcat(string, "~n~Buying your own house will allow you to customize the interior and store your goodies!");
                 strcat(string, "~n~Buying a garage will allow you to keep your car from being stolen, repair it, and upgrade it! ");
                 strcat(string, "~n~Buying your own business is an excellent source of income! There are many different types!");
@@ -29407,12 +29407,12 @@ public TutorialTimer(playerid, stage)
 			    TogglePlayerControllable(playerid, 1);
 				mysql_format(connectionID, queryBuffer, sizeof(queryBuffer), "UPDATE "#TABLE_USERS" SET setup = 0, gender = %i, age = %i, skin = %i WHERE uid = %i", PlayerData[playerid][pGender], PlayerData[playerid][pAge], PlayerData[playerid][pSkin], PlayerData[playerid][pID]);
 				mysql_tquery(connectionID, queryBuffer);
-				SendClientMessage(playerid, COLOR_WHITE, "Welcome to {00aa00}Prospect Roleplay{FFFFFF}. Make sure to visit www.prospectrp.net for news and updates.");
+				SendClientMessage(playerid, COLOR_WHITE, "Welcome to {00aa00}Garuda Roleplay{FFFFFF}. Make sure to visit discord.gg/garudarp for news and updates.");
 				SendClientMessage(playerid, COLOR_WHITE, "Use the {FFFF90}/locate{FFFFFF} command to point to locations of jobs, businesses, and common places.");
 				StopAudioStreamForPlayer(playerid);
 		        DestroyDynamic3DTextLabel(fRepfamtext[playerid]);
 		        fRepfamtext[playerid] = Text3D:INVALID_3DTEXT_ID;
-				SendStaffMessage(COLOR_YELLOW, "OnPlayerSpawn: %s[%d] has just spawned on Prospect Roleplay for the first time!", GetRPName(playerid), playerid);
+				SendStaffMessage(COLOR_YELLOW, "OnPlayerSpawn: %s[%d] has just spawned on Garuda Roleplay for the first time!", GetRPName(playerid), playerid);
    				SendClientMessage(playerid, COLOR_AQUA, "You need a driver's license, the DMV has been marked on your map. Navigate to the marker to begin your drivers test.");
    				PlayerData[playerid][pCP] = CHECKPOINT_MISC;
                 SetPlayerCheckpoint(playerid, 1219.2590, -1812.1093, 16.5938, 3.0);
@@ -30891,7 +30891,7 @@ public MinuteTimer()
 	}
 	if(gHour != hour)
 	{
-	    SendClientMessageToAllEx(COLOR_WHITE, "Prospect Roleplay: The time is now {AFAFAF}%02d:00{FFFFFF}.", hour);
+	    SendClientMessageToAllEx(COLOR_WHITE, "Garuda Roleplay: The time is now {AFAFAF}%02d:00{FFFFFF}.", hour);
         autoWeather();
 		new budget;
 		for(new i = 0; i < MAX_FACTIONS; i ++)
@@ -31237,7 +31237,7 @@ public MinuteTimer()
 
 		        if(ReportInfo[i][rTime] <= 0 && ReportInfo[i][rAccepted] == 0)
 		        {
-		            SendClientMessage(ReportInfo[i][rReporter], COLOR_GREY, "Your report has expired. You can make an admin request on www.prospectrp.net if you still need help.");
+		            SendClientMessage(ReportInfo[i][rReporter], COLOR_GREY, "Your report has expired. You can make an admin request on discord.gg/garudarp if you still need help.");
 		            ReportInfo[i][rExists] = 0;
 		        }
 			}
@@ -33828,7 +33828,7 @@ public OnQueryFinished(threadid, extraid)
 				if(cache_get_field_content_int(0, "permanent"))
 				    SendClientMessageEx(extraid, COLOR_YELLOW, "You are permanently banned from this server.");
 				else
-					SendClientMessageEx(extraid, COLOR_YELLOW, "You are banned from this server. You can appeal your ban at www.prospectrp.net.");
+					SendClientMessageEx(extraid, COLOR_YELLOW, "You are banned from this server. You can appeal your ban at discord.gg/garudarp.");
 
 				SendClientMessageEx(extraid, COLOR_LIGHTRED, "Admin: %s", bannedby);
 	            SendClientMessageEx(extraid, COLOR_LIGHTRED, "Date: %s", date);
@@ -33895,7 +33895,7 @@ public OnQueryFinished(threadid, extraid)
 	        else if(cache_get_field_content_int(0, "locked"))
          	{
           		SendClientMessage(extraid, COLOR_LIGHTRED, "* This account is currently locked. Post an administrative request to have it lifted.");
-          		Dialog_Show(extraid, DIALOG_NONE, DIALOG_STYLE_MSGBOX, "{00aa00}P:RP{FFFFFF} | Unable to Login", "{FFFFFF}This account is currently locked.\n\nYou can post an administrative request on {00aa00}www.prospectrp.net{FFFFFF} to have it lifted.", "Cancel", "");
+          		Dialog_Show(extraid, DIALOG_NONE, DIALOG_STYLE_MSGBOX, "{00aa00}P:RP{FFFFFF} | Unable to Login", "{FFFFFF}This account is currently locked.\n\nYou can post an administrative request on {00aa00}discord.gg/garudarp{FFFFFF} to have it lifted.", "Cancel", "");
             	SendAdminMessage(COLOR_YELLOW, "AdmWarning: %s tried to login with a locked account.", GetRPName(extraid));
              	KickPlayer(extraid);
             }
@@ -34272,15 +34272,15 @@ public OnQueryFinished(threadid, extraid)
 						}
 
         	        	if(PlayerData[extraid][pAdmin] > 0) {
-							SendClientMessageEx(extraid, COLOR_WHITE, "Prospect Roleplay: You have logged in as a {FF6347}level %i %s{FFFFFF}.", PlayerData[extraid][pAdmin], GetAdminRank(extraid));
+							SendClientMessageEx(extraid, COLOR_WHITE, "Garuda Roleplay: You have logged in as a {FF6347}level %i %s{FFFFFF}.", PlayerData[extraid][pAdmin], GetAdminRank(extraid));
 						} else if(PlayerData[extraid][pHelper] > 0) {
-						    SendClientMessageEx(extraid, COLOR_WHITE, "Prospect Roleplay: You have logged in as a {33CCFF}%s{FFFFFF}.", GetAdminRank(extraid));
+						    SendClientMessageEx(extraid, COLOR_WHITE, "Garuda Roleplay: You have logged in as a {33CCFF}%s{FFFFFF}.", GetAdminRank(extraid));
 						} else if(PlayerData[extraid][pDonator] > 0) {
-						    SendClientMessageEx(extraid, COLOR_WHITE, "Prospect Roleplay: You have logged in as a {D909D9}%s VIP{FFFFFF}.", GetVIPRank(PlayerData[extraid][pDonator]));
+						    SendClientMessageEx(extraid, COLOR_WHITE, "Garuda Roleplay: You have logged in as a {D909D9}%s VIP{FFFFFF}.", GetVIPRank(PlayerData[extraid][pDonator]));
         	        	} else if(PlayerData[extraid][pLevel] >= 2) {
-        	        	    SendClientMessageEx(extraid, COLOR_WHITE, "Prospect Roleplay: You have logged in as a {AFAFAF}level %i player{FFFFFF}.", PlayerData[extraid][pLevel]);
+        	        	    SendClientMessageEx(extraid, COLOR_WHITE, "Garuda Roleplay: You have logged in as a {AFAFAF}level %i player{FFFFFF}.", PlayerData[extraid][pLevel]);
 						} else {
-						    SendClientMessage(extraid, COLOR_WHITE, "Prospect Roleplay: You have logged in as a {AFAFAF}level 1 newbie{FFFFFF}.");
+						    SendClientMessage(extraid, COLOR_WHITE, "Garuda Roleplay: You have logged in as a {AFAFAF}level 1 newbie{FFFFFF}.");
 						}
 
 					    SendClientMessageEx(extraid, COLOR_SERVERDEF, "Your last login was on the %s (server time).", GetDate());
@@ -35513,10 +35513,10 @@ public OnQueryFinished(threadid, extraid)
 					mysql_format(connectionID, queryBuffer, sizeof(queryBuffer), "UPDATE "#TABLE_USERS" SET setup = 0, gender = %i, age = %i, skin = %i WHERE uid = %i", PlayerData[extraid][pGender], PlayerData[extraid][pAge], PlayerData[extraid][pSkin], PlayerData[extraid][pID]);
 					mysql_tquery(connectionID, queryBuffer);
 
-					SendClientMessage(extraid, COLOR_WHITE, "Welcome to {00aa00}Prospect Roleplay{FFFFFF}. Make sure to visit www.prospectrp.net for news and updates.");
+					SendClientMessage(extraid, COLOR_WHITE, "Welcome to {00aa00}Garuda Roleplay{FFFFFF}. Make sure to visit discord.gg/garudarp for news and updates.");
 					SendClientMessage(extraid, COLOR_WHITE, "Use the {FFFF90}/locate{FFFFFF} command to point to locations of jobs, businesses, and common places.");
 
-					SendStaffMessage(COLOR_YELLOW, "OnPlayerSpawn: %s[%d] has just spawned on Prospect Roleplay for the first time!", GetRPName(extraid), extraid);
+					SendStaffMessage(COLOR_YELLOW, "OnPlayerSpawn: %s[%d] has just spawned on Garuda Roleplay for the first time!", GetRPName(extraid), extraid);
 					displayWelcomeMessage(extraid);
 					StopAudioStreamForPlayer(extraid);
 	                PlayerData[extraid][pReferralUID] = cache_get_field_content_int(0, "uid");
@@ -35944,8 +35944,8 @@ public OnGameModeInit()
 
  // Default values, don't touch them - Renisal
     SetGameModeText("Loading...");
-	SendRconCommand("weburl www.prospectrp.net");
-	print("Prospect Roleplay is loading...");
+	SendRconCommand("weburl discord.gg/garudarp");
+	print("Garuda Roleplay is loading...");
     connectionID = mysql_connect(MYSQL_HOSTNAME, MYSQL_USERNAME, MYSQL_DATABASE, MYSQL_PASSWORD);
 
 	if(mysql_errno(connectionID))
@@ -36055,7 +36055,7 @@ public OnGameModeInit()
 
 		print("______________________________________________");
 		print("| An edit of Limitless Roleplay		        |");
-		print("| Prospect Roleplay by Renisal		        |");
+		print("| Garuda Roleplay by Renisal		        |");
 		print("| Gamemode loaded successfully.              |");
 		print("______________________________________________");
 		for(new o; o < CountDynamicObjects(); o++)
@@ -38051,7 +38051,7 @@ public OnPlayerConnect(playerid)
 	GetPlayerName(playerid, PlayerData[playerid][pUsername], MAX_PLAYER_NAME);
     DestroyDynamic3DTextLabel(fRepfamtext[playerid]);
     fRepfamtext[playerid] = Text3D:INVALID_3DTEXT_ID;
-	SendClientMessage(playerid, 0xA9C4E4FF, "Establishing connection to the {F7A763}Prospect Roleplay{A9C4E4} please wait...");
+	SendClientMessage(playerid, 0xA9C4E4FF, "Establishing connection to the {F7A763}Garuda Roleplay{A9C4E4} please wait...");
 
 
 	/////////////aerodrom nikola tesla
@@ -39379,7 +39379,7 @@ public OnPlayerSpawn(playerid)
 	//	AnimationCameraView(playerid, 1,false);
 		InsideTut[playerid] = 1;
 		new tstr[1024];
-		strcat(tstr, "Hello there, welcome to Prospect Roleplay!\nThanks for choosing us as your Roleplay destination\n");
+		strcat(tstr, "Hello there, welcome to Garuda Roleplay!\nThanks for choosing us as your Roleplay destination\n");
 		strcat(tstr, "This tutorial will guide you through the basic steps of the server\n");
 		strcat(tstr, "Please enjoy this short tutorial to get to know more about our server\n\n");
 		strcat(tstr, "{00aa00}Press next to continue.");
@@ -39389,7 +39389,7 @@ public OnPlayerSpawn(playerid)
 		Dialog_Show(playerid,DIALOG_SHOW_TUTORIAL,DIALOG_STYLE_MSGBOX,"{F7A763}Tutorial - Welcome", tstr, "Next", "");
 		SetPlayerVirtualWorld(playerid, 0);
 		TogglePlayerControllable(playerid, 0);
-//		SendClientMessage(playerid, COLOR_WHITE, "Welcome to {F7A763}Prospect Roleplay{FFFFFF}. You have successfully registered your account on our server.");
+//		SendClientMessage(playerid, COLOR_WHITE, "Welcome to {F7A763}Garuda Roleplay{FFFFFF}. You have successfully registered your account on our server.");
 //		SendClientMessage(playerid, COLOR_WHITE, "Before you can play, you are required to fill in some information then watch a brief tutorial.");
 	}
 	else if(PlayerData[playerid][pJailTime] > 0)
@@ -44288,7 +44288,7 @@ Dialog:DIALOG_SHOW_TUTORIAL(playerid, response, listitem, inputtext[])
 				InterpolateCameraPos(playerid, 1244.807250, -1896.417480, 62.970653, 1320.417602, -1480.743286, 78.601524, 5000);
 				InterpolateCameraLookAt(playerid, 1243.523193, -1892.262817, 60.502914, 1318.168212, -1476.724731, 76.654434, 5000);
 				SetPlayerPos(playerid, 1310.9757,-1445.2444,-27.2783);
-				strcat(str, "{FFFFFF}This is the market area, the most common hangout on Prospect Roleplay\n");
+				strcat(str, "{FFFFFF}This is the market area, the most common hangout on Garuda Roleplay\n");
 				strcat(str, "You'll be starting out as a level 1 newbie with no upgrades. You'll need to level up with XP.\n");
 				strcat(str, "For every hour you play, you'll gain 1 respect point. You earn this on your paycheck.\n");
 				strcat(str, "Paychecks will be given out once every hour when the time hits xx:00.\n");
@@ -44308,7 +44308,7 @@ Dialog:DIALOG_SHOW_TUTORIAL(playerid, response, listitem, inputtext[])
 				InterpolateCameraPos(playerid, 1320.417602, -1480.743408, 78.601516, 1482.683227, -1628.944824, 44.981044, 5000);
 				InterpolateCameraLookAt(playerid, 1317.750488, -1476.783447, 77.116455, 1486.893188, -1631.457153, 43.999187, 5000);
 				SetPlayerPos(playerid, 1493.3798,-1668.6997,-15.7351);
-				strcat(str, "{FFFFFF}Prospect Roleplay has many great factions to offer.\n");
+				strcat(str, "{FFFFFF}Garuda Roleplay has many great factions to offer.\n");
 				strcat(str, "You're currently looking at the Los Santos Police Department.\n");
 				strcat(str, "Factions are legal organizations, each with their own unique roles.\n");
                 strcat(str, "Whether it be enforcing the law, saving lives, or reporting the news.\n");
@@ -44331,7 +44331,7 @@ Dialog:DIALOG_SHOW_TUTORIAL(playerid, response, listitem, inputtext[])
 
 
 				strcat(str, "{FFFFFF}Doing things the legal way isnt your type? We've got you covered\n");
-				strcat(str, "Here on Prospect Roleplay we have an amazing gang system with many unique features!\n");
+				strcat(str, "Here on Garuda Roleplay we have an amazing gang system with many unique features!\n");
 				strcat(str, "Gangs are illegal organizations you may join by roleplaying with the higher ranks.\n");
 				strcat(str, "Gangs offer many different types of roleplay, from street gangs to mafias & cartels.\n");
 				strcat(str, "Grab yourself a gun and roleplay your way into a gang and start claiming turfs!\n\n");
@@ -44352,7 +44352,7 @@ Dialog:DIALOG_SHOW_TUTORIAL(playerid, response, listitem, inputtext[])
 
 
 				strcat(str, "{FFFFFF}Want your own piece of real estate? We've got you covered!\n");
-				strcat(str, "Here on Prospect Roleplay we offer a wide variety of property types you may own.\n");
+				strcat(str, "Here on Garuda Roleplay we offer a wide variety of property types you may own.\n");
 				strcat(str, "Buying your own house will allow you to customize the interior and store your goodies.\n");
 				strcat(str, "Buying a garage will allow you to keep your car from being stolen, repair it, and upgrade it.\n");
                 strcat(str, "Buying your own business is an excellent source of income! There are many different types!\n");
@@ -44380,7 +44380,7 @@ Dialog:DIALOG_SHOW_TUTORIAL(playerid, response, listitem, inputtext[])
 				strcat(str, "3.) No Powergaming - Powergaming is commiting unrealistic acts and forcing actions upon others.\n");
 				strcat(str, "4.) No hacking/cheating - We have zero tolerance for people who use cheats. Permanent ban.\n");
 				strcat(str, "5.) No exploiting - If you find a bug that gives you an unfair advantage, report it on the forums.\n");
-                strcat(str, "Please visit our website www.prospectrp.net for a complete list of our rules!\n\n");
+                strcat(str, "Please visit our website discord.gg/garudarp for a complete list of our rules!\n\n");
 				strcat(str, "{00aa00}Press next to continue.");
 				Dialog_Show(playerid, DIALOG_SHOW_TUTORIAL, DIALOG_STYLE_MSGBOX, "{F7A763}Tutorial - Basic Rules", str, "Next", "");
 			}
@@ -44395,7 +44395,7 @@ Dialog:DIALOG_SHOW_TUTORIAL(playerid, response, listitem, inputtext[])
 				InterpolateCameraLookAt(playerid, 2219.667968, -1134.274780, 39.310207, 1760.993774, -1269.778442, 123.835456, 5500);
 				strcat(str, "{FFFFFF}This tutorial was designed to help you get started in the server.\n");
 				strcat(str, "Make sure to sign-up on the forums forum.prospectrp.net to stay connected with us.\n");
-				strcat(str, "Thank you, and we hope you have a nice experience in Prospect Roleplay!\n");
+				strcat(str, "Thank you, and we hope you have a nice experience in Garuda Roleplay!\n");
 				strcat(str, "So get out there! Get a job and buy yourself some property, make a name for yourself!\n");
 				strcat(str, "Remember! Rich people have the most power so try not to get bankrupt.\n\n");
 				strcat(str, "{00aa00}Wishing you best of luck!");
@@ -45317,13 +45317,13 @@ Dialog:ACCOUNT_CREATION(playerid, response, listitem, inputtext[])
 		    TogglePlayerControllable(playerid, 1);
 			mysql_format(connectionID, queryBuffer, sizeof(queryBuffer), "UPDATE "#TABLE_USERS" SET setup = 0, gender = %i, age = %i, skin = %i WHERE uid = %i", PlayerData[playerid][pGender], PlayerData[playerid][pAge], PlayerData[playerid][pSkin], PlayerData[playerid][pID]);
 			mysql_tquery(connectionID, queryBuffer);
-			SendClientMessage(playerid, COLOR_WHITE, "Welcome to {F7A763}Prospect Roleplay{FFFFFF}. Make sure to visit www.prospectrp.net for news and updates.");
+			SendClientMessage(playerid, COLOR_WHITE, "Welcome to {F7A763}Garuda Roleplay{FFFFFF}. Make sure to visit discord.gg/garudarp for news and updates.");
 			SendClientMessage(playerid, COLOR_WHITE, "Use the {FFFF90}/locate{FFFFFF} command to point to locations of jobs, businesses, and common places.");
             displayWelcomeMessage(playerid);
 			StopAudioStreamForPlayer(playerid);
 	        DestroyDynamic3DTextLabel(fRepfamtext[playerid]);
 	        fRepfamtext[playerid] = Text3D:INVALID_3DTEXT_ID;
-			SendStaffMessage(COLOR_YELLOW, "OnPlayerSpawn: %s[%d] has just spawned on Prospect Roleplay for the first time!", GetRPName(playerid), playerid);
+			SendStaffMessage(COLOR_YELLOW, "OnPlayerSpawn: %s[%d] has just spawned on Garuda Roleplay for the first time!", GetRPName(playerid), playerid);
 			SendClientMessage(playerid, COLOR_AQUA, "You need a driver's license, the DMV has been marked on your map. Navigate to the marker to begin your drivers test.");
 			PlayerData[playerid][pCP] = CHECKPOINT_MISC;
             SetPlayerCheckpoint(playerid, 1219.2590, -1812.1093, 16.5938, 3.0);
@@ -51975,7 +51975,7 @@ Dialog:DIALOG_NEWBWELCOME(playerid, response, listitem, inputtext[])
 		}
 		else
 		{
-		    Dialog_Show(playerid, DIALOG_NONE, DIALOG_STYLE_MSGBOX, "{00aa00}P:RP{FFFFFF} | Failed", "{FFFFFF}Unfortunately there are no members of the {33CCFF}helper team{FFFFFF} online :(.\nYou can also try /newb, This is where most of the community can help you with simple questions such as \"Where is the Bank\".\nYou can also checkout {00aa00}www.prospectrp.net{FFFFFF} for beginner tutorials.", "Cancel", "");
+		    Dialog_Show(playerid, DIALOG_NONE, DIALOG_STYLE_MSGBOX, "{00aa00}P:RP{FFFFFF} | Failed", "{FFFFFF}Unfortunately there are no members of the {33CCFF}helper team{FFFFFF} online :(.\nYou can also try /newb, This is where most of the community can help you with simple questions such as \"Where is the Bank\".\nYou can also checkout {00aa00}discord.gg/garudarp{FFFFFF} for beginner tutorials.", "Cancel", "");
 		}
 	}
 	return 1;
@@ -52341,9 +52341,9 @@ Dialog:DIALOG_RULES(playerid, response, listitem, inputtext[])
 	        case 8: Dialog_Show(playerid, DIALOG_NONE, DIALOG_STYLE_MSGBOX, "{FFFF00}Policy on meta-gaming", "Using out of character information for in character purposes is not allowed.", "Close", "");
 	        case 9: Dialog_Show(playerid, DIALOG_NONE, DIALOG_STYLE_MSGBOX, "{FFFF00}Policy on money-farming", "Money-farming is when you create new accounts to leech spawn money\nThis will always result in a permanant ban.", "Close", "");
             case 10: Dialog_Show(playerid, DIALOG_NONE, DIALOG_STYLE_MSGBOX, "{FFFF00}Policy on lying to admins", "Intentionally lying to an administrator is not allowed.", "Close", "");
-            case 11: Dialog_Show(playerid, DIALOG_NONE, DIALOG_STYLE_MSGBOX, "{FFFF00}Policy on robbery", "You can only rob the same player ONCE in 24 hours.\nPlease follow regulations regarding max. robbery, etc (available at www.prospectrp.net)", "Close", "");
-            case 12: Dialog_Show(playerid, DIALOG_NONE, DIALOG_STYLE_MSGBOX, "{FFFF00}Policy on scamming", "Donation scams are prohibited\nPlease follow regulations regarding max. scamming, etc (available at www.prospectrp.net)", "Close", "");
-			case 13: Dialog_Show(playerid, DIALOG_NONE, DIALOG_STYLE_MSGBOX, "Full list of rules", "{FFFFFF}Please visit {00aa00}www.prospectrp.net{FFFFFF} for a complete list of rules.", "Close", "");
+            case 11: Dialog_Show(playerid, DIALOG_NONE, DIALOG_STYLE_MSGBOX, "{FFFF00}Policy on robbery", "You can only rob the same player ONCE in 24 hours.\nPlease follow regulations regarding max. robbery, etc (available at discord.gg/garudarp)", "Close", "");
+            case 12: Dialog_Show(playerid, DIALOG_NONE, DIALOG_STYLE_MSGBOX, "{FFFF00}Policy on scamming", "Donation scams are prohibited\nPlease follow regulations regarding max. scamming, etc (available at discord.gg/garudarp)", "Close", "");
+			case 13: Dialog_Show(playerid, DIALOG_NONE, DIALOG_STYLE_MSGBOX, "Full list of rules", "{FFFFFF}Please visit {00aa00}discord.gg/garudarp{FFFFFF} for a complete list of rules.", "Close", "");
 		}
 	}
 	return 1;
@@ -55323,7 +55323,7 @@ CMD:rewards(playerid)
     strcat(string, "\n  300 Playing Hours\t7 Days Emerald VIP, 1 Car, 1 Rim Kit and 3 Exp");
     strcat(string, "\n_______________________________________________________________");
 //    strcat(string, "\n\nWorried how will you receive your rewards? Well nothing to worry about! You will automatically Receive your Rewards :)");
-    strcat(string, "\n\nEnjoy the game and Stay Active! Have fun - Prospect Roleplay");
+    strcat(string, "\n\nEnjoy the game and Stay Active! Have fun - Garuda Roleplay");
     Dialog_Show(playerid, 0 , DIALOG_STYLE_MSGBOX, "Automatic Reward - Playing Hours", string, "Close", "");
     return 1;
 }
@@ -59265,7 +59265,7 @@ CMD:nro(playerid, params[])
 
  	SendAdminMessage(COLOR_LIGHTRED, "ADMIN: %s has trashed report %i from %s as their report involves a non-rulebreaking offense.", GetRPName(playerid), reportid, GetRPName(ReportInfo[reportid][rReporter]));
 	SendClientMessageEx(ReportInfo[reportid][rReporter], COLOR_LIGHTRED, "%s has trashed your report as it involves a non-rulebreaking offense", GetRPName(playerid));
-	SendClientMessageEx(ReportInfo[reportid][rReporter], COLOR_LIGHTRED, "Please visit our rules page at www.prospectrp.net for a full list of rulebreaking offenses.");
+	SendClientMessageEx(ReportInfo[reportid][rReporter], COLOR_LIGHTRED, "Please visit our rules page at discord.gg/garudarp for a full list of rulebreaking offenses.");
 	ReportInfo[reportid][rExists] = 0;
 	return 1;
 }
@@ -59382,7 +59382,7 @@ CMD:post(playerid, params[])
 
  	SendAdminMessage(COLOR_LIGHTRED, "ADMIN: %s has trashed report %i from %s as it needs to be handled on the forums.", GetRPName(playerid), reportid, GetRPName(ReportInfo[reportid][rReporter]));
 	SendClientMessageEx(ReportInfo[reportid][rReporter], COLOR_LIGHTRED, "%s has trashed your report as your issue at hand must be handled on our forums.", GetRPName(playerid));
-	SendClientMessageEx(ReportInfo[reportid][rReporter], COLOR_LIGHTRED, "Please visit our website at www.prospectrp.net in order to to resolve this issue.");
+	SendClientMessageEx(ReportInfo[reportid][rReporter], COLOR_LIGHTRED, "Please visit our website at discord.gg/garudarp in order to to resolve this issue.");
 	ReportInfo[reportid][rExists] = 0;
 	return 1;
 }
@@ -85949,7 +85949,7 @@ CMD:serverstats(playerid, params[])
 	for(new i = 0; i < MAX_FACTIONS; i ++) 	 if(FactionInfo[i][fType]) 		factions++;
 	for(new i = 0; i < MAX_LOCKERS; i ++) 	 if(LockerInfo[i][lExists]) 	lockers++;
 
-	SendClientMessage(playerid, COLOR_SERVERDEF, "______ Prospect Roleplay Stats ______");
+	SendClientMessage(playerid, COLOR_SERVERDEF, "______ Garuda Roleplay Stats ______");
 	SendClientMessageEx(playerid, COLOR_GREY2, "Connections: %i - Registered: %i - Kill Counter: %i - Death Counter: %i - Hours Played: %i", gConnections, gTotalRegistered, gTotalKills, gTotalDeaths, gTotalHours);
 	SendClientMessageEx(playerid, COLOR_GREY2, "Houses: %i/%i - Businesses: %i/%i - Garages: %i/%i - Lands: %i/%i - Vehicles: %i/%i", houses, MAX_HOUSES, businesses, MAX_BUSINESSES, garages, MAX_GARAGES, lands, MAX_LANDS, vehicles, MAX_VEHICLES);
 	SendClientMessageEx(playerid, COLOR_GREY2, "Entrances: %i/%i - Turfs: %i/%i - Points: %i/%i - Gangs: %i/%i - Factions: %i/%i - Lockers: %i/%i", entrances, MAX_ENTRANCES, turfs, MAX_TURFS, points, MAX_POINTS, gangs, MAX_GANGS, factions, MAX_FACTIONS, lockers, MAX_LOCKERS);
@@ -86212,8 +86212,8 @@ CMD:info(playerid, params[])
 CMD:information(playerid, params[])
 {
 	SendClientMessage(playerid, COLOR_SERVERDEF, "_____ Server Information _____");
-	SendClientMessageEx(playerid, COLOR_GREY2, "Website: www.prospectrp.net");
-	SendClientMessageEx(playerid, COLOR_GREY2, "Discord: www.prospectrp.net/discord");
+	SendClientMessageEx(playerid, COLOR_GREY2, "Website: discord.gg/garudarp");
+	SendClientMessageEx(playerid, COLOR_GREY2, "Discord: discord.gg/garudarp/discord");
 	SendClientMessageEx(playerid, COLOR_GREY2, "UCP: Development");
 	SendClientMessage(playerid, COLOR_GREY2, "Shop: Development");
 	return 1;
